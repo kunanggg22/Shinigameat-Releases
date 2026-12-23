@@ -1,7 +1,8 @@
 {
-  "versionCode": 45,
-  "versionName": "1.2.3",
-  "downloadUrl": "https://github.com/kunanggg22/Shinigameat-Releases/releases/download/v1.2.3/shinigameat-v1.2.3.apk",
-  "sha256": "8e3fad8419374e729ae39805e636da35042fee989811d69b2ffa81a3abcee517",
-  "isMandatory": false
+  "versionCode": 56,
+  "versionName": "1.3.4",
+  "downloadUrl": "https://github.com/kunanggg22/Shinigameat-Releases/releases/download/v1.3.4/shinigameat-v1.3.4.apk",
+  "sha256": "95b6e196a8fd47a1f50cc7ab12c2b8c1fefeca62677ac55e8e650dc2cf560776",
+  "isMandatory": false,
+  "changelog": "- Layar pembaruan baru bergaya sheet iOS: changelog rapi, progress bar halus, tombol pill, ikon aplikasi\n- Teks pembaruan dalam Bahasa Indonesia, pakai font Inter & tema aplikasi\n- Komentar: gambar bisa dibuka layar penuh (pinch zoom, swipe-down), preview maks 260dp + border tipis; padding tidak dobel\n- Komentar: divider inset, tombol vote pill beranimasi + haptic, balasan dalam kartu abu dengan avatar mini\n- Sheet komentar Reader: jumlah komentar dalam pill + divider muncul saat di-scroll\n- List chapter Reader: chapter aktif di-highlight + badge \"Dibaca\", yang sudah dibaca redup, sort Terbaru/Terlama langsung ke ujung daftar, tombol \"Ke Chapter Ini\", angka tabular\n- Riwayat: tombol panah kanan langsung ke reader, judul/gambar tetap ke Series\n- Reader: latar gelap solid, loading minimalis \"Memuat chapter...\", shimmer gelap, coba ulang otomatis saat jaringan kembali\n- Series: tidak macet saat DNS lambat (detail & chapter paralel, retry, reload otomatis); sinopsis lebih rapi\n- Home: skeleton load-more mengisi sel kosong, animasi item halus, skeleton shimmer"
 }
